@@ -342,6 +342,26 @@ nav.scrolled{background:rgba(26,26,24,0.93);backdrop-filter:blur(12px);padding:1
   color:rgba(255,255,255,0.6);
 }
 
+/* DOWNTOWN & GYRO PARK GALLERY */
+.downtown-gallery{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px;
+}
+.downtown-gallery figure{
+  margin:0;position:relative;border-radius:3px;overflow:hidden;background:var(--peer);
+  box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+.downtown-gallery img{
+  width:100%;height:200px;object-fit:cover;display:block;transition:transform .35s ease;
+}
+.downtown-gallery a:hover img{transform:scale(1.05)}
+.downtown-gallery figcaption{
+  font-size:0.72rem;font-weight:500;letter-spacing:0.03em;color:var(--stone);
+  padding:9px 12px;background:var(--white);
+}
+@media(max-width:900px){.downtown-gallery{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.downtown-gallery{grid-template-columns:1fr 1fr}.downtown-gallery img{height:160px}}
+@media(max-width:420px){.downtown-gallery{grid-template-columns:1fr}}
+
 /* WINE & FOOD */
 .wine-section{background:var(--peer);padding:96px 40px}
 .wine-grid{
@@ -862,6 +882,30 @@ footer{
         <div style="width:100%;height:160px;border-radius:2px;margin:10px 0 12px;background-image:url('images/kid-fishing-dock-lake.jpg');background-size:cover;background-position:center 20%;"></div>
         <p>This is the thing that doesn't show up in a brochure. When someone in Osoyoos needs help — a fundraiser, a meal train, signs in windows — the town shows up. It's a community in the actual sense of the word. You notice it within weeks of arriving.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOWNTOWN & GYRO PARK GALLERY -->
+<section class="section" id="downtown">
+  <div class="section-inner">
+    <div class="reveal">
+      <span class="eyebrow">Downtown &amp; Gyro Park</span>
+      <h2 class="section-title">Main Street on<br/><em>an ordinary Tuesday.</em></h2>
+      <p class="body-text" style="max-width:600px">This is what the walkable core actually looks like — not staged, not a brochure shot. Main Street's shops, the lakefront at Gyro Park, and the corner by Watermark Beach Resort.</p>
+    </div>
+    <div class="downtown-gallery reveal" style="transition-delay:0.15s">
+      <figure><a href="images/gyro-park-bandshell-lake-osoyoos.jpg"><img src="images/gyro-park-bandshell-lake-osoyoos.jpg" alt="Gyro Park bandshell with lake and mountain view, Osoyoos" loading="lazy"></a><figcaption>Gyro Park bandshell</figcaption></figure>
+      <figure><a href="images/gyro-park-lakefront-fields-osoyoos.jpg"><img src="images/gyro-park-lakefront-fields-osoyoos.jpg" alt="Gyro Park open lawn and sports fields along Osoyoos Lake" loading="lazy"></a><figcaption>Gyro Park lakefront fields</figcaption></figure>
+      <figure><a href="images/gyro-park-beach-lawn-treed-osoyoos.jpg"><img src="images/gyro-park-beach-lawn-treed-osoyoos.jpg" alt="Shaded lawn and beach at Gyro Park, Osoyoos, in summer" loading="lazy"></a><figcaption>Beach &amp; shade at Gyro Park</figcaption></figure>
+      <figure><a href="images/gyro-park-pavilion-lakefront-osoyoos.jpg"><img src="images/gyro-park-pavilion-lakefront-osoyoos.jpg" alt="Gyro Park lakefront concession pavilion with tiled roof, Osoyoos" loading="lazy"></a><figcaption>Lakefront pavilion</figcaption></figure>
+      <figure><a href="images/gyro-park-boardwalk-concession-osoyoos.jpg"><img src="images/gyro-park-boardwalk-concession-osoyoos.jpg" alt="Boardwalk path through Gyro Park toward the beach, Osoyoos" loading="lazy"></a><figcaption>Boardwalk to the beach</figcaption></figure>
+      <figure><a href="images/downtown-osoyoos-shoppers-drug-mart-main-street.jpg"><img src="images/downtown-osoyoos-shoppers-drug-mart-main-street.jpg" alt="Shoppers Drug Mart and Main Street storefronts, downtown Osoyoos" loading="lazy"></a><figcaption>Main Street pharmacy &amp; shops</figcaption></figure>
+      <figure><a href="images/downtown-osoyoos-main-street-shops.jpg"><img src="images/downtown-osoyoos-main-street-shops.jpg" alt="Main Street storefronts and mountain backdrop, downtown Osoyoos" loading="lazy"></a><figcaption>Main Street storefronts</figcaption></figure>
+      <figure><a href="images/downtown-osoyoos-main-street-storefronts.jpg"><img src="images/downtown-osoyoos-main-street-storefronts.jpg" alt="Downtown Osoyoos Main Street with parked cars and local shops" loading="lazy"></a><figcaption>Downtown parking &amp; shops</figcaption></figure>
+      <figure><a href="images/downtown-osoyoos-15-park-intersection.jpg"><img src="images/downtown-osoyoos-15-park-intersection.jpg" alt="Downtown Osoyoos main intersection near 15 Park and the Nightbird Pub" loading="lazy"></a><figcaption>Main intersection, 15 Park</figcaption></figure>
+      <figure><a href="images/watermark-resort-main-street-mountain-view.jpg"><img src="images/watermark-resort-main-street-mountain-view.jpg" alt="Watermark Beach Resort on Main Street with mountain backdrop, Osoyoos" loading="lazy"></a><figcaption>Watermark Beach Resort</figcaption></figure>
+      <figure><a href="images/watermark-resort-corner-tower-boston-pizza.jpg"><img src="images/watermark-resort-corner-tower-boston-pizza.jpg" alt="Watermark Beach Resort corner tower and street-level shops, Osoyoos" loading="lazy"></a><figcaption>Watermark corner &amp; retail</figcaption></figure>
     </div>
   </div>
 </section>
